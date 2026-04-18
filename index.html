@@ -9,12 +9,18 @@
 
 
 <button onclick="showUsers()">Показать пользователей</button>
+<div id="usersList"></div>
 
 <script>
-let users = ["Aibek", "Alex", "John", "Mike"];
+let users = ["Aibek", "Alex", "John", "Mike", "David"];
 
 function showUsers() {
-    console.log(users);
+    let list = document.getElementById("usersList");
+    list.innerHTML = "";
+
+    for (let i = 0; i < users.length; i++) {
+        list.innerHTML += "<p>" + users[i] + "</p>";
+    }
 }
 </script>
 

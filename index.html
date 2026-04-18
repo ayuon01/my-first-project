@@ -7,16 +7,14 @@
 
 <h1>Мой сайт</h1>
 
-<button onclick="sayHello()">Нажми меня</button>
-<button onclick="sayBye()">Пока</button>
+
+<button onclick="showUsers()">Показать пользователей</button>
 
 <script>
-function sayHello() {
-    alert("Привет, ты нажал кнопку!");
-}
+let users = ["Aibek", "Alex", "John", "Mike"];
 
-function sayBye() {
-    alert("Пока! Ты нажал вторую кнопку!");
+function showUsers() {
+    console.log(users);
 }
 </script>
 
